@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sensor-Based Smart Bridge Model</title>
+    <meta name="description" content="A futuristic, sensor-based smart bridge model designed for safety and efficiency.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&family=Outfit:wght@400;700;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+
+    <!-- Custom Cursor -->
+    <div class="cursor-glow"></div>
+
+    <!-- Loading Animation -->
+    <div id="loader" class="loader">
+        <div class="loader-content">
+            <div class="bridge-spinner"></div>
+            <h2>INITIALIZING SMART SYSTEM...</h2>
+            <div class="progress-bar"><div class="progress-fill"></div></div>
+        </div>
+    </div>
+
+    <!-- 3D Canvas Background for the Bridge -->
+    <canvas id="bg-canvas"></canvas>
+
+    <main class="content-wrapper">
+        
+        <!-- Navbar -->
+        <nav class="navbar glass-panel">
+            <div class="logo">SMART<span class="highlight">BRIDGE</span></div>
+            <ul class="nav-links">
+                <li><a href="#about">About</a></li>
+                <li><a href="#components">Components</a></li>
+                <li><a href="#working">Working</a></li>
+                <li><a href="#comparison">Comparison</a></li>
+            </ul>
+        </nav>
+
+        <!-- 1. Hero Section -->
+        <section id="hero" class="hero-section glass-panel-clear">
+            <div class="hero-content">
+                <h1 class="hero-title">SENSOR-BASED<br><span class="highlight">SMART BRIDGE</span> MODEL</h1>
+                <p class="hero-subtitle" style="font-family: 'Outfit'; letter-spacing: 1px; line-height: 1.6;">Automated infrastructure leveraging <span class="highlight">IR localization</span> & real-time actuation for intelligent traffic control and collision prevention.</p>
+                <a href="#about" class="btn-glow">Explore Project <span class="arrow">↓</span></a>
+            </div>
+        </section>
+
+        <!-- 2. About Section -->
+        <section id="about" class="section glass-section">
+            <div class="container">
+                <h2 class="section-title">ABOUT THE <span class="highlight">PROJECT</span></h2>
+                <div class="about-grid">
+                    <div class="about-card glass-panel interactive">
+                        <div class="icon">🌍</div>
+                        <h3>The Vision</h3>
+                        <p>Our model transforms traditional infrastructure into an autonomous, safety-first paradigm using real-time sensor data.</p>
+                    </div>
+                    <div class="about-card glass-panel interactive">
+                        <div class="icon">🤖</div>
+                        <h3>Why It Exists</h3>
+                        <p>To eliminate manual errors, optimize traffic flow, and ensure structural safety through automated, intelligent responses.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 3. Components Section -->
+        <section id="components" class="section section-dark">
+            <div class="container">
+                <h2 class="section-title"><span class="highlight">CORE</span> HARDWARE</h2>
+                <div class="components-grid">
+                    <div class="component-card glass-panel interactive">
+                        <h4>IR Sensors</h4>
+                        <p>Detects approaching vessels or physical barriers with high precision.</p>
+                        <div class="glow-orb blue"></div>
+                    </div>
+                    <div class="component-card glass-panel interactive">
+                        <h4>Arduino Uno</h4>
+                        <p>The central brain, processing sensor inputs into actionable commands.</p>
+                        <div class="glow-orb green"></div>
+                    </div>
+                    <div class="component-card glass-panel interactive">
+                        <h4>Servo Motors</h4>
+                        <p>Provides precise mechanical actuation to move the bridge spans.</p>
+                        <div class="glow-orb blue"></div>
+                    </div>
+                    <div class="component-card glass-panel interactive">
+                        <h4>Buzzer & LEDs</h4>
+                        <p>Visual and auditory alerts to notify operators and traffic.</p>
+                        <div class="glow-orb green"></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 4. Working Principle Section -->
+        <section id="working" class="section glass-section">
+            <div class="container">
+                <h2 class="section-title">SYSTEM <span class="highlight">ARCHITECTURE</span></h2>
+                <div class="flow-container">
+                    <div class="flow-step glass-panel">
+                        <div class="step-num">01</div>
+                        <h3>Sensor Detection</h3>
+                        <p>IR sensors detect incoming vessels or physical barriers effectively.</p>
+                    </div>
+                    <div class="flow-arrow">➜</div>
+                    <div class="flow-step glass-panel">
+                        <div class="step-num">02</div>
+                        <h3>Controller Processing</h3>
+                        <p>The Arduino computes data in real-time and triggers safety protocols.</p>
+                    </div>
+                    <div class="flow-arrow">➜</div>
+                    <div class="flow-step glass-panel">
+                        <div class="step-num">03</div>
+                        <h3>Motor Actuation</h3>
+                        <p>Servo motors safely raise or lower the bridge while traffic is halted.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 5. Comparison Section -->
+        <section id="comparison" class="section section-dark">
+            <div class="container">
+                <h2 class="section-title">TRADITIONAL VS <span class="highlight">SMART</span></h2>
+                <div class="split-screen">
+                    <div class="split-side traditional glass-panel">
+                        <h3>Pamban Bridge (Traditional)</h3>
+                        <ul>
+                            <li>❌ Manual operator required</li>
+                            <li>❌ Slower response time</li>
+                            <li>❌ Vulnerable to human error</li>
+                            <li>❌ Limited real-time monitoring</li>
+                        </ul>
+                    </div>
+                    <div class="split-side smart glass-panel glow-border">
+                        <h3>Our Smart Model</h3>
+                        <ul>
+                            <li>✅ Fully autonomous system</li>
+                            <li>✅ Millisecond response times</li>
+                            <li>✅ Automated safety fail-safes</li>
+                            <li>✅ Continuous sensor telemetry</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 6. Future Scope Section -->
+        <section id="future" class="section glass-section">
+            <div class="container">
+                <h2 class="section-title">THE <span class="highlight">HORIZON</span></h2>
+                <div class="future-grid">
+                    <div class="feature-item glass-panel interactive">
+                        <h3>AI Integration</h3>
+                        <p>Predictive maintenance and advanced traffic routing.</p>
+                    </div>
+                    <div class="feature-item glass-panel interactive">
+                        <h3>IoT Telemetry</h3>
+                        <p>Cloud connectivity for remote monitoring from anywhere.</p>
+                    </div>
+                    <div class="feature-item glass-panel interactive">
+                        <h3>Energy Harvesting</h3>
+                        <p>Self-sustaining power grids using solar and kinetic energy.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 7. SDG Goals Section -->
+        <section id="sdg" class="section section-dark">
+            <div class="container">
+                <h2 class="section-title">SUSTAINABLE DEVELOPMENT <span class="highlight">GOALS</span></h2>
+                <div class="sdg-grid">
+                    <div class="sdg-card sdg-9">
+                        <div class="sdg-num">9</div>
+                        <h4>Industry, Innovation <br>& Infrastructure</h4>
+                    </div>
+                    <div class="sdg-card sdg-11">
+                        <div class="sdg-num">11</div>
+                        <h4>Sustainable Cities <br>& Communities</h4>
+                    </div>
+                    <div class="sdg-card sdg-3">
+                        <div class="sdg-num">3</div>
+                        <h4>Good Health <br>& Well-being</h4>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 8. Footer -->
+        <footer id="contact" class="glass-panel" style="padding: 20px; border-radius: 20px 20px 0 0; margin-top: 50px;">
+            <div class="footer-content" style="text-align: center;">
+                <p class="copyright">© 2026 Sensor-Based Smart Bridge Project. All rights reserved.</p>
+            </div>
+        </footer>
+
+    </main>
+
+    <!-- Scripts via CDN -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+    <!-- Standard Script Import for Three.js to avoid CORS issues on local files -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    <script src="./main.js"></script>
+</body>
+</html>
